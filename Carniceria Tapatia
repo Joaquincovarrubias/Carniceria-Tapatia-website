@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carnicería Tapatia – Gainesville, GA</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #ffffff; /* White background */
+            color: #1a1a1a;      /* Black text */
+        }
+
+        header {
+            background: #c62828;  /* Red */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header img {
+            width: 120px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: #000000;  /* Black */
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a, nav button {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            background: none;
+            border: none;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        nav a:hover, nav button:hover {
+            text-decoration: underline;
+        }
+
+        .section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1604908177522-040c6616ce2b?auto=format&fit=crop&w=1200&q=80')
+                center/cover no-repeat;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 10px black;
+            font-size: 2.5rem;
+            font-weight: bold;
+            text-align: center;
+            padding: 20px;
+            background-color: #000; /* fallback black */
+        }
+
+        .menu-list {
+            margin-top: 20px;
+        }
+
+        .menu-item {
+            background: #ffffff;   /* White cards */
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border: 2px solid #c62828; /* Red border */
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        footer {
+            background: #000000; /* Black footer */
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #c62828; /* Red button */
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 15px;
+            border: 2px solid black;
+        }
+
+        .btn:hover {
+            background: #000000; /* Black hover */
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- Replace this logo URL with your real store logo -->
+        <img src="https://via.placeholder.com/150x150.png?text=Carniceria+Tapatia+Logo" alt="Store Logo">
+        <h1>Carnicería Tapatia</h1>
+        <p>Authentic Mexican Butcher & Grocery • Gainesville, Georgia</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+        <button id="langToggle">ES</button>
+    </nav>
+
+    <div class="hero">
+        Fresh • Authentic • Local
+    </div>
+
+    <section class="section" id="about">
+        <h2>About Us</h2>
+        <p>
+            Welcome to <strong>Carnicería Tapatia</strong>, your local source for fresh meats,
+            Mexican groceries, spices, produce, and traditional Latin American products in 
+            Gainesville, Georgia. We pride ourselves on friendly service, quality cuts, and authentic flavors.
+        </p>
+    </section>
+
+    <section class="section" id="menu">
+        <h2>Our Menu</h2>
+
+        <div class="menu-list">
+            <div class="menu-item">
+                <h3>Carne Asada</h3>
+                <p>Freshly cut beef marinated in our house blend.</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Pollo Adobado</h3>
+                <p>Seasoned chicken ready to grill.</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Chorizo</h3>
+                <p>Authentic Mexican-style sausage made fresh.</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Prepared Foods</h3>
+                <p>House-made salsas, marinated meats, and daily specials.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <p><strong>Location:</strong> Gainesville, Georgia</p>
+        <p><strong>Business Hours:</strong><br>
+            Monday – Friday: 9:00 AM – 9:00 PM<br>
+            Saturday – Sunday: 8:00 AM – 9:00 PM
+        </p>
+        <p><strong>Phone:</strong> (000) 000-0000</p>
+
+        <a class="btn" href="https://maps.google.com" target="_blank">Find Us on Google Maps</a>
+    </section>
+
+    <footer>
+        © 2025 Carnicería Tapatia — Designed with ❤️
+    </footer>
+
+    <!-- Language Switcher Script -->
+    <script>
+        const toggleBtn = document.getElementById("langToggle");
+        let currentLang = "en";
+
+        toggleBtn.addEventListener("click", () => {
+            currentLang = currentLang === "en" ? "es" : "en";
+            toggleBtn.textContent = currentLang === "en" ? "ES" : "EN";
+
+            document.querySelectorAll("[data-en]").forEach(el => {
+                el.textContent = el.getAttribute(`data-${currentLang}`);
+            });
+        });
+    </script>
+
+</body>
+</html>
